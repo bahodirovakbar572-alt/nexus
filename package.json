@@ -1,0 +1,13 @@
+{
+  "name": "nexus-messenger",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NEXUS — Production-oriented Telegram-style messenger platform with Liquid Glass design and WebCrypto E2EE",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  }
+}
